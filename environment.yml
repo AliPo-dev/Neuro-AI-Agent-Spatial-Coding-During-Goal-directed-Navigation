@@ -1,0 +1,21 @@
+name: predictive-maze-navigation
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - numpy=1.26
+  - pandas
+  - matplotlib
+  - pytorch-cpu
+  - tensorboard
+  - imageio
+  - imageio-ffmpeg
+  - opencv
+  - pillow
+  - tqdm
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+      - gym==0.26.2
